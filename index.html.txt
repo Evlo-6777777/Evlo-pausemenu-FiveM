@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>aypo-pausemenu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="overlay" class="overlay hidden">
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand-line">
+          <span id="srv-name" class="srv-name">Nexus Roleplay</span>
+          <span id="srv-sub" class="srv-sub">FiveM Roleplay Server</span>
+        </div>
+
+        <nav class="nav">
+          <button class="nav-btn primary" data-action="resume">Resume</button>
+          <button class="nav-btn" data-action="map">Map</button>
+          <button class="nav-btn" data-action="settings">Settings & Keybinds</button>
+          <button class="nav-btn" data-action="discord" id="btn-discord">Discord</button>
+          <button class="nav-btn danger" data-action="disconnect">Disconnect</button>
+        </nav>
+
+        <div class="meta">
+          <div class="meta-item">
+            <span class="meta-label">Player ID</span>
+            <span id="meta-id" class="meta-val">0</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Online</span>
+            <span id="meta-online" class="meta-val">0 / 32</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="stage">
+        <img src="logo.png" alt="Server Logo" class="logo" />
+      </main>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
